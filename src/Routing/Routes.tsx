@@ -15,7 +15,7 @@ const AppRoutes = () => (
        
         <Route path="/author" element={<AllAuthor />} />
         <Route path="/author/:authorId" element={<Author />} />
-        <Route path="/author/:authorId/blog/:blogId" element={<BlogDetails />} />
+        <Route path="/blog/:id" element={<BlogDetails />} />
 
         <Route path="*" element={<NotFound />} />
       </Routes>
