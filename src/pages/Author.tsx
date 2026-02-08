@@ -21,7 +21,7 @@ const Author: React.FC = () => {
       <ul>
         {authorBlogs.map(blog => (
           <li key={blog.id}>
-            <Link to={`/author/${authorId}/blog/${blog.id}`}>
+           <Link to={`/blog/${blog.id}`}>
               {blog.title}
             </Link>
           </li>
