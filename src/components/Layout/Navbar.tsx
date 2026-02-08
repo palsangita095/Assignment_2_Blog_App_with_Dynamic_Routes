@@ -26,6 +26,7 @@ const Navbar: React.FC = () => {
         <Link to="/" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none' }}>Home</Link>
         <Link to="/" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none' }}>Blog Details</Link>
         <Link to="/Author" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none' }}>Author</Link>
+        <Link to="/Notfound" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none' }}>Unknown Link</Link>
       </div>
     </nav>
   );
