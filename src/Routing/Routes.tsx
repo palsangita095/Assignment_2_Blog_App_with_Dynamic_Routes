@@ -1,22 +1,20 @@
+
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import Home from '../pages/Home';
-import BlogDetails from '../pages/BlogDetails';
+import Blog from '../pages/Blog';
 import Author from '../pages/Author';
-import AllAuthor from '../pages/AllAuthor';
 import NotFound from '../pages/NotFound';
 import Wrapper from '../components/Layout/Wrapper';
+import AllAuthor from '../pages/AllAuthor';
 
 const AppRoutes = () => (
   <BrowserRouter>
     <Wrapper>
       <Routes>
         <Route path="/" element={<Home />} />
-
-       
-        <Route path="/author" element={<AllAuthor />} />
-        <Route path="/author/:authorId" element={<Author />} />
-        <Route path="/blog/:id" element={<BlogDetails />} />
-
+        <Route path="/blog/:id" element={<Blog />} />
+       <Route path="/author" element={<AllAuthor />} />
+       <Route path="/author/:authorId" element={<Author />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </Wrapper>
@@ -24,3 +22,4 @@ const AppRoutes = () => (
 );
 
 export default AppRoutes;
+
